@@ -233,7 +233,7 @@ export function CheckoutForm({ defaults, config, whatsapp }: { defaults: { fullN
               </div>
             </div>
           ) : (
-            <div className="space-y-3 rounded-md bg-fluo p-4 text-[15px]">
+            <div className="space-y-3 rounded-md bg-lilas p-4 text-[15px]">
               <p className="flex items-start gap-2"><AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden /> {!config.codEnabled ? t.checkout.noPayment : d && !d.deliverable ? t.checkout.deliveryUnavailable : t.checkout.codUnavailable}</p>
               {waLink() ? (
                 <Button asChild className="h-11 rounded-full bg-success-strong text-white hover:bg-success-strong/90">

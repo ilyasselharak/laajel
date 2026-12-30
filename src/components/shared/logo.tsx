@@ -3,12 +3,12 @@
 import { Link, useI18n } from "@/i18n/client";
 import { cn } from "@/lib/utils";
 
-/** The bolt: "urgent", in navy on the safety-yellow square. Same drawing as /icon.svg. */
+/** The bolt: "urgent", in white on the red square. Same drawing as /icon.svg. */
 export function LogoMark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" aria-hidden className={cn("size-9 shrink-0", className)}>
       <rect width="64" height="64" rx="12" fill="var(--spark)" />
-      <path d="M36 6 L14 36 H30 L26 58 L50 26 H34 Z" fill="var(--ink)" />
+      <path d="M36 6 L14 36 H30 L26 58 L50 26 H34 Z" fill="#ffffff" />
     </svg>
   );
 }

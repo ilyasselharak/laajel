@@ -80,10 +80,10 @@ export function ProductGallery({ images, name }: { images: Img[]; name: string }
         </span>
         {images.length > 1 ? (
           <>
-            <button type="button" onClick={() => goTo(index - 1)} className="absolute start-3 top-1/2 hidden size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white hover:bg-fluo sm:flex" aria-label={t.product.prevImage}>
+            <button type="button" onClick={() => goTo(index - 1)} className="absolute start-3 top-1/2 hidden size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white hover:bg-lilas sm:flex" aria-label={t.product.prevImage}>
               <ChevronLeft className="size-5 rtl:-scale-x-100" />
             </button>
-            <button type="button" onClick={() => goTo(index + 1)} className="absolute end-3 top-1/2 hidden size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white hover:bg-fluo sm:flex" aria-label={t.product.nextImage}>
+            <button type="button" onClick={() => goTo(index + 1)} className="absolute end-3 top-1/2 hidden size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white hover:bg-lilas sm:flex" aria-label={t.product.nextImage}>
               <ChevronRight className="size-5 rtl:-scale-x-100" />
             </button>
             <div className="absolute inset-x-0 bottom-3 flex justify-center gap-1.5 sm:hidden" aria-hidden>

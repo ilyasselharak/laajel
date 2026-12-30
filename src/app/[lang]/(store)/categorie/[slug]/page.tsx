@@ -89,7 +89,7 @@ export default async function CategoryPage({ params, searchParams }: PageProps<"
       </PageBand>
       {urgentSlug ? (
         <div className="container-page pt-4">
-          <Link href={`/panne/${urgentSlug}`} className="flex min-h-14 items-center gap-3 rounded-lg border-2 border-ink bg-spark px-4 py-3 text-[16px] font-semibold text-ink">
+          <Link href={`/panne/${urgentSlug}`} className="flex min-h-14 items-center gap-3 rounded-lg border-2 border-ink bg-spark px-4 py-3 text-[16px] font-semibold text-white">
             <Zap className="size-5 shrink-0" aria-hidden />
             <span>{t.urgent.banner}</span>
           </Link>

@@ -38,7 +38,7 @@ export async function Header() {
           <div className="ms-auto flex items-center gap-0.5">
             <LanguageSwitch withIcon={false} className="me-1 hidden px-2 py-2 text-[15px] hover:underline sm:inline-flex" />
             <span className="max-sm:hidden"><AccountButton /></span>
-            <Link href="/#panne" className="mx-1 inline-flex h-10 items-center rounded-lg border-2 border-ink bg-spark px-4 text-[15px] font-bold text-ink hover:bg-[#ffcd3f] max-lg:hidden">{t.urgent.short}</Link>
+            <Link href="/#panne" className="mx-1 inline-flex h-10 items-center rounded-lg border-2 border-ink bg-spark px-4 text-[15px] font-bold text-white hover:bg-brand-strong max-lg:hidden">{t.urgent.short}</Link>
             <CartButton />
           </div>
         </div>

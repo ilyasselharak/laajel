@@ -68,24 +68,24 @@
 }
 
 /* ─── Electro Laajel tokens ────────────────────────────────
-   A repair van, not a showroom: a cool workshop grey (paper), deep navy ink for text and actions,
-   and one safety yellow (signal) kept for urgency only: the hero band, the hazard stripe and the
-   "Commander maintenant" button. Green means "in stock / delivered", red only "the last one". */
+   Red and white: one strong red (#e30613) for actions, the hero band and the
+   "Commander maintenant" button, near-black ink for text, light neutral greys for surfaces.
+   Green means "in stock / delivered". */
 :root {
   --font-display: var(--font-condensed), var(--font-body), system-ui, sans-serif;
-  --ink-base: #102a43;
-  --nova: #14467a;
-  --nova-strong: #0c3360;
-  --halo: #fff0bf;
-  --spark: #ffc21a;
-  --aube: #f2f4f7;
+  --ink-base: #1d1d1f;
+  --nova: #e30613;
+  --nova-strong: #b0000f;
+  --halo: #fdeeee;
+  --spark: #e30613;
+  --aube: #f5f5f6;
   --brand: var(--nova);
   --brand-strong: var(--nova-strong);
   --lilas: var(--halo);
-  --pale: #e8ecf1;
+  --pale: #ececee;
   --fluo: var(--spark);
-  --cedar: #3e5468;
-  --rule: #d3dae2;
+  --cedar: #4a4a50;
+  --rule: #dcdce0;
   --background: var(--aube);
   --foreground: var(--ink-base);
   --card: #ffffff;
@@ -96,8 +96,8 @@
   --primary-foreground: #ffffff;
   --secondary: var(--halo);
   --secondary-foreground: var(--ink-base);
-  --muted: #e8ecf1;
-  --muted-foreground: #4f6072;
+  --muted: #ececee;
+  --muted-foreground: #5a5a62;
   --accent: var(--halo);
   --accent-foreground: var(--ink-base);
   --ink: var(--ink-base);
@@ -105,25 +105,25 @@
   --success: #0f7b4f;
   --success-strong: #0a6340;
   --destructive: #b8302a;
-  --border: #d3dae2;
-  --input: #8f9cab;
+  --border: #dcdce0;
+  --input: #9a9aa2;
   --ring: var(--nova);
-  --chart-1: #14467a;
-  --chart-2: #ffc21a;
-  --chart-3: #102a43;
-  --chart-4: #4f6072;
-  --chart-5: #8fb3d9;
+  --chart-1: #e30613;
+  --chart-2: #1d1d1f;
+  --chart-3: #b0000f;
+  --chart-4: #5a5a62;
+  --chart-5: #f4a3a8;
   --radius: 0.5rem;
   --shadow-card: none;
-  --shadow-lift: 0 16px 30px -22px rgb(16 42 67 / 0.6);
-  --shadow-sheet: 0 1px 0 rgb(16 42 67 / 0.1);
+  --shadow-lift: 0 16px 30px -22px rgb(29 29 31 / 0.5);
+  --shadow-sheet: 0 1px 0 rgb(29 29 31 / 0.1);
   --sidebar: #ffffff;
   --sidebar-foreground: var(--ink-base);
   --sidebar-primary: var(--nova);
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #e8ecf1;
+  --sidebar-accent: #ececee;
   --sidebar-accent-foreground: var(--ink-base);
-  --sidebar-border: #d3dae2;
+  --sidebar-border: #dcdce0;
   --sidebar-ring: var(--nova);
 }
 
@@ -146,7 +146,7 @@
     @apply font-heading tracking-tight;
   }
   ::selection {
-    background: var(--fluo);
+    background: var(--halo);
     color: var(--ink);
   }
   :focus-visible {
@@ -167,7 +167,7 @@
 }
 
 /* The hero band: safety yellow, ended by a thin hazard stripe. The only loud thing on the site. */
-.signal-band { background: var(--spark); color: var(--ink); position: relative; }
+.signal-band { background: var(--spark); color: #fff; position: relative; }
 .signal-band::after {
   content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 10px;
   background: repeating-linear-gradient(-45deg, var(--ink) 0 14px, var(--spark) 14px 28px);
@@ -196,10 +196,10 @@
 /* The urgent action: yellow, ink text, a hard shadow that presses in when clicked. */
 .order-now {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; height: 48px; padding: 0 1.25rem;
-  border-radius: 10px; background: var(--spark); color: var(--ink); font-weight: 700; font-size: 16px; white-space: nowrap;
+  border-radius: 10px; background: var(--spark); color: #fff; font-weight: 700; font-size: 16px; white-space: nowrap;
   border: 2px solid var(--ink); box-shadow: 0 3px 0 var(--ink); transition: transform 0.08s ease, box-shadow 0.08s ease;
 }
-.order-now:hover { background: #ffcd3f; }
+.order-now:hover { background: var(--nova-strong); }
 .order-now:active { transform: translateY(3px); box-shadow: 0 0 0 var(--ink); }
 .order-now:disabled { opacity: 0.55; cursor: not-allowed; }
 
